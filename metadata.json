@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Green Road",
+  "description": "A trekking community platform for the Green Road club, featuring event scheduling, GPS check-ins, photo galleries, and AI-powered hiking assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
